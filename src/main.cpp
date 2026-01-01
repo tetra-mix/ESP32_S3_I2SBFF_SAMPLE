@@ -1,9 +1,3 @@
-// SPDX-FileCopyrightText: 2016 Sandeep Mistry
-// SPDX-FileCopyrightText: 2022 Earle F. Philhower, III
-// SPDX-FileCopyrightText: 2023 Ladyada for Adafruit Industries
-//
-// SPDX-License-Identifier: MIT
-
 /*
   Simple square wave generator using I2S on ESP32-S3 (Arduino framework).
   Outputs stereo (L+R) to a MAX98357/ MAX08357 compatible I2S amplifier.
